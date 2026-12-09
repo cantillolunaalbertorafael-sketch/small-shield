@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.example.totemshift.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["InventoryMenuMixin"],
+  "client": [
+    "MultiPlayerGameModeMixin",
+    "CameraMixin",
+    "KeyMappingMixin",
+    "EntityTurnMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
